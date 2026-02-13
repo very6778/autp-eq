@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local data / artifacts
+data/
+logs/
+checkpoints/
+*.pt
+*.npy
+*.jsonl
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

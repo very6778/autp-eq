@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# M2 Air 16 GB recommended MPS env
+export PYTORCH_ENABLE_MPS_FALLBACK=1
+export PYTORCH_MPS_HIGH_WATERMARK_RATIO=1.1
+export PYTORCH_MPS_LOW_WATERMARK_RATIO=0.9
